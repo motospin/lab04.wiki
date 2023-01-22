@@ -7,4 +7,4 @@
 
 __________________________________________________________
 
-https://media.giphy.com/media/nduopboCzUnoF7Sp8q/giphy.gif
+<img src="https://media.giphy.com/media/nduopboCzUnoF7Sp8q/giphy.gif" /></h1>
